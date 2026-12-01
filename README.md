@@ -1,2 +1,2 @@
 # DSA-PRACTICE
-my daily problems i java
+my daily problems in java
