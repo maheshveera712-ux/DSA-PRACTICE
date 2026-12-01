@@ -1,0 +1,24 @@
+class Solution {
+    public static int[] lcmAndGcd(int a, int b) {
+        int gcd;
+        int x,y;
+         x=a;
+         y=b;
+            while(a>0&&b>0){
+        if(a>b){
+            a=a%b;
+        }
+        else{
+            b=b%a;  
+        }
+    }
+    if(a==0){
+         gcd=b;
+    }
+    else{
+     gcd=a;
+    }
+    int lcm=(x*y)/gcd;
+     return new int[]{lcm, gcd};
+    }
+}
