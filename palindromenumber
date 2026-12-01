@@ -1,0 +1,20 @@
+class Solution {
+//drivers
+    public boolean isPalindrome(int x) {
+    //dup=duplicate for storing originalvalue for checking reversenumber and originalnum
+        int dup=x;
+        int rev=0;
+        int lastd=0;
+        if(0>x){
+            return false;
+        }
+        while(x>0){
+            lastd=x%10;
+            x=x/10;
+            //rev=reversenumber
+         rev=(rev*10)+lastd;
+        }
+        return rev==dup;
+        
+    }
+}
