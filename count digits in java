@@ -1,0 +1,16 @@
+class Solution {
+//drivers
+    public int countDigits(int n) {
+        int count;
+        count=0;
+      //for counting number for zero
+        if (n==0){
+            count=1;
+        }
+        while(n>0){
+            count++;
+            n=n/10;
+        }
+        return count;
+    }
+}
