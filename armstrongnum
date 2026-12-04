@@ -1,1 +1,37 @@
-
+class Solution {
+    public boolean armstrongNumber(int n) {
+        int sum=0;
+        int lastd=0;
+        int lastd1=0;
+        int i;
+        int power=0;
+    int dup=n;
+    int m1=n;
+        int mul=1;
+        int count=0;
+        if(n==0){
+            return false;
+        }
+    while(n>0){
+         count++;
+         lastd=n%10;
+         n=n/10;
+    }
+    power=count;
+    while(m1>0){
+        mul=1;
+        lastd1=m1%10;
+    for(i = 1; i <= power; i++) {
+        mul*=lastd1;
+    }
+     m1=m1/10;
+    sum+=mul;
+    }
+    if(sum==dup){
+        return true;
+    }
+        else{
+            return false;
+        }
+    }
+}
